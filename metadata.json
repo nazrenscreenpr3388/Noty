@@ -1,0 +1,6 @@
+{
+  "name": "Noty",
+  "description": "Offline-first lecture voice recorder and multilingual (English, Hindi, Hinglish) notes and summary app stored locally for privacy.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
